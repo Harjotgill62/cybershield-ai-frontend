@@ -1,0 +1,1 @@
+# Milestone 1–2\n\nArchitecture decisions are documented. The current archive contains a runnable FastAPI + SQLite foundation and a React/Vite frontend shell with a live backend health check. ML, event ingestion, incident correlation, full dashboard pages and deployment are intentionally scheduled for later phases.\n

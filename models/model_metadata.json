@@ -1,0 +1,257 @@
+{
+  "model_version": "1.0.0",
+  "selected_model": "RandomForest",
+  "dataset_name": "synthetic-demonstration-data",
+  "trained_at": "2026-12-13T21:48:01.491764+00:00",
+  "features": [
+    "source_port",
+    "destination_port",
+    "protocol_code",
+    "connection_duration",
+    "packets",
+    "bytes_sent",
+    "bytes_received",
+    "failed_logins",
+    "login_hour",
+    "new_device",
+    "unusual_location",
+    "request_rate",
+    "data_transfer_rate",
+    "connection_frequency",
+    "user_activity_score"
+  ],
+  "results": {
+    "LogisticRegression": {
+      "accuracy": 0.9905,
+      "macro_precision": 0.9906,
+      "macro_recall": 0.9905,
+      "macro_f1": 0.9905,
+      "classification_report": {
+        "BENIGN": {
+          "precision": 0.9775280898876404,
+          "recall": 0.9942857142857143,
+          "f1-score": 0.9858356940509915,
+          "support": 175.0
+        },
+        "BRUTE_FORCE": {
+          "precision": 1.0,
+          "recall": 0.9885714285714285,
+          "f1-score": 0.9942528735632183,
+          "support": 175.0
+        },
+        "DATA_EXFILTRATION": {
+          "precision": 1.0,
+          "recall": 0.9885714285714285,
+          "f1-score": 0.9942528735632183,
+          "support": 175.0
+        },
+        "DOS": {
+          "precision": 1.0,
+          "recall": 0.9828571428571429,
+          "f1-score": 0.9913544668587896,
+          "support": 175.0
+        },
+        "PORT_SCAN": {
+          "precision": 0.9830508474576272,
+          "recall": 0.9942857142857143,
+          "f1-score": 0.9886363636363636,
+          "support": 175.0
+        },
+        "SUSPICIOUS_LOGIN": {
+          "precision": 0.9830508474576272,
+          "recall": 0.9942857142857143,
+          "f1-score": 0.9886363636363636,
+          "support": 175.0
+        },
+        "accuracy": 0.9904761904761905,
+        "macro avg": {
+          "precision": 0.9906049641338158,
+          "recall": 0.9904761904761906,
+          "f1-score": 0.9904947725514908,
+          "support": 1050.0
+        },
+        "weighted avg": {
+          "precision": 0.9906049641338157,
+          "recall": 0.9904761904761905,
+          "f1-score": 0.9904947725514909,
+          "support": 1050.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          174,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          173,
+          0,
+          0,
+          0,
+          2
+        ],
+        [
+          2,
+          0,
+          173,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          172,
+          3,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          174,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          174
+        ]
+      ],
+      "class_labels": [
+        "BENIGN",
+        "BRUTE_FORCE",
+        "DATA_EXFILTRATION",
+        "DOS",
+        "PORT_SCAN",
+        "SUSPICIOUS_LOGIN"
+      ]
+    },
+    "RandomForest": {
+      "accuracy": 0.999,
+      "macro_precision": 0.9991,
+      "macro_recall": 0.999,
+      "macro_f1": 0.999,
+      "classification_report": {
+        "BENIGN": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 175.0
+        },
+        "BRUTE_FORCE": {
+          "precision": 1.0,
+          "recall": 0.9942857142857143,
+          "f1-score": 0.997134670487106,
+          "support": 175.0
+        },
+        "DATA_EXFILTRATION": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 175.0
+        },
+        "DOS": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 175.0
+        },
+        "PORT_SCAN": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 175.0
+        },
+        "SUSPICIOUS_LOGIN": {
+          "precision": 0.9943181818181818,
+          "recall": 1.0,
+          "f1-score": 0.9971509971509972,
+          "support": 175.0
+        },
+        "accuracy": 0.9990476190476191,
+        "macro avg": {
+          "precision": 0.9990530303030303,
+          "recall": 0.9990476190476191,
+          "f1-score": 0.9990476112730171,
+          "support": 1050.0
+        },
+        "weighted avg": {
+          "precision": 0.9990530303030303,
+          "recall": 0.9990476190476191,
+          "f1-score": 0.9990476112730173,
+          "support": 1050.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          175,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          174,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          175,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          175,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          175,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          175
+        ]
+      ],
+      "class_labels": [
+        "BENIGN",
+        "BRUTE_FORCE",
+        "DATA_EXFILTRATION",
+        "DOS",
+        "PORT_SCAN",
+        "SUSPICIOUS_LOGIN"
+      ]
+    }
+  },
+  "dataset_notice": "Synthetic demonstration dataset",
+  "anomaly_training_rows": 525
+}

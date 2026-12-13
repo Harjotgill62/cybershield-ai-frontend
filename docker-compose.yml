@@ -1,0 +1,12 @@
+services:
+  backend:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      DATABASE_URL: sqlite:////app/data/cybershield.db
+      CORS_ORIGINS: http://localhost:5173
+    volumes:
+      - cybershield_data:/app/data
+volumes:
+  cybershield_data:
